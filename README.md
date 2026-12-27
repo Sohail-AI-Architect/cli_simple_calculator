@@ -1,66 +1,37 @@
-# CLI Simple Calculator
+# Terminal calculator
 
-A simple **Command Line Interface (CLI) Calculator** built with **TypeScript** and **Node.js**, powered by **Inquirer**.  
-This project allows you to perform basic arithmetic operations directly in the terminal.
+Perform basic arithmetic from an interactive prompt.
 
----
+[![CI](https://github.com/Sohail-AI-Architect/cli_simple_calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/cli_simple_calculator/actions/workflows/ci.yml) ![TypeScript](https://img.shields.io/badge/TypeScript-155e75?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-374151?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-166534)
 
-## ✨ Features
-- Addition ➕  
-- Subtraction ➖  
-- Multiplication ✖️  
-- Division ➗  
-- User-friendly CLI with **Inquirer**  
+[Check runs](https://github.com/Sohail-AI-Architect/cli_simple_calculator/actions) · [Report an issue](https://github.com/Sohail-AI-Architect/cli_simple_calculator/issues)
 
----
+## How it works
 
-## 📦 Installation
+Inquirer collects the operands and operation. The entry point calculates and prints one result.
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/<your-username>/cli-simple-calculator.git
-Navigate into the folder:
+## Run locally
 
-cd cli-simple-calculator
+Use Node.js 24 and npm.
 
+~~~sh
+git clone https://github.com/Sohail-AI-Architect/cli_simple_calculator.git
+cd cli_simple_calculator
+npm ci --ignore-scripts
+node index.js
+~~~
 
-Install dependencies:
+Try adding 7 and 5. Use a nonzero divisor for division.
 
-npm install
+No environment keys are required for this example.
 
-🚀 Usage
+## Verify changes
 
-Run the calculator using:
+~~~sh
+npm ci --ignore-scripts
+node --check index.js
+~~~
 
-npx ts-node index.ts
+## Attribution
 
-
-You will be prompted in the terminal to:
-
-Enter the first number
-
-Choose an operation
-
-Enter the second number
-
-The result will be displayed instantly ✅
-
-🛠️ Built With
-
-Node.js
-
-TypeScript
-
-Inquirer
-
-🎯 Goal
-
-This project is part of the TypeScript learning assignments and is aimed at practicing:
-
-CLI development
-
-TypeScript basics
-
-Using Inquirer for interactive prompts
-
-✨ Happy Calculating!
+The package credits Syeda Shanzay as the author.
